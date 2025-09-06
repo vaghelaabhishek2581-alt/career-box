@@ -1,0 +1,97 @@
+import { Faculty } from '@/types/business';
+import { NextResponse } from 'next/server';
+
+const mockFaculties: Faculty[] = [
+    {
+      id: '1',
+      name: 'Dr. Shyam Sundar',
+      designation: 'Director',
+      department: 'Dept. of Mathematics',
+      qualification: 'Phd. in Mathematics',
+      experience: '16 Years',
+      specialization: ['Applied Mathematics', 'Statistics', 'Data Science'],
+      bio: 'Expert in Applied Mathematics and Statistics',
+      image: '',
+    },
+    {
+      id: '2',
+      name: 'Dr. Priya Sharma',
+      designation: 'Professor',
+      department: 'Dept. of Computer Science',
+      qualification: 'Ph.D. in Computer Science',
+      experience: '12 Years',
+      specialization: ['Machine Learning', 'Artificial Intelligence', 'Data Mining'],
+      bio: 'Expert in AI and ML',
+      image: '',
+    },
+    {
+      id: '3',
+      name: 'Dr. Rajesh Kumar',
+      designation: 'Associate Professor',
+      department: 'Dept. of Physics',
+      qualification: 'Ph.D. in Physics',
+      experience: '10 Years',
+      specialization: ['Quantum Physics', 'Theoretical Physics', 'Nuclear Physics'],
+      bio: 'Expert in Quantum Physics',
+      image: '',
+    },
+    {
+      id: '4',
+      name: 'Dr. Meera Patel',
+      designation: 'Assistant Professor',
+      department: 'Dept. of Chemistry',
+      qualification: 'Ph.D. in Chemistry',
+      experience: '8 Years',
+      specialization: ['Organic Chemistry', 'Biochemistry', 'Material Science'],
+      bio: 'Expert in Organic Chemistry',
+      image: '',
+    },
+    {
+      id: '5',
+      name: 'Dr. Anand Singh',
+      designation: 'Professor',
+      department: 'Dept. of Mathematics',
+      qualification: 'Ph.D. in Mathematics',
+      experience: '14 Years',
+      specialization: ['Pure Mathematics', 'Number Theory', 'Algebra'],
+      bio: 'Expert in Pure Mathematics',
+      image: '',
+    },
+    {
+      id: '6',
+      name: 'Dr. Sanjay Verma',
+      designation: 'Associate Professor',
+      department: 'Dept. of Computer Science',
+      qualification: 'Ph.D. in Computer Science',
+      experience: '11 Years',
+      specialization: ['Software Engineering', 'Cloud Computing', 'Cybersecurity'],
+      bio: 'Expert in Software Engineering',
+      image: '',
+    },
+    {
+      id: '7',
+      name: 'Dr. Neha Gupta',
+      designation: 'Assistant Professor',
+      department: 'Dept. of Physics',
+      qualification: 'Ph.D. in Physics',
+      experience: '7 Years',
+      specialization: ['Astrophysics', 'Space Science', 'Cosmology'],
+      bio: 'Expert in Astrophysics',
+      image: '',
+    },
+    {
+      id: '8',
+      name: 'Dr. Amit Shah',
+      designation: 'Professor',
+      department: 'Dept. of Chemistry',
+      qualification: 'Ph.D. in Chemistry',
+      experience: '15 Years',
+      specialization: ['Physical Chemistry', 'Nanotechnology', 'Surface Science'],
+      bio: 'Expert in Physical Chemistry',
+      image: '',
+    }
+  ]
+
+export async function GET() {
+    return NextResponse.json(mockFaculties);
+}

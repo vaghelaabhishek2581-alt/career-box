@@ -1,0 +1,17 @@
+.accountSettings {
+  @apply mx-auto p-[25px];
+}
+.accountSettings .pageHeading {
+  @apply mb-[20px] block;
+}
+.accountSettings .iconColorBlue {
+  @apply text-blue-700;
+}
+.accountSettings .iconColorRed {
+  @apply text-red-500;
+}
+.accountSettings .mainTitleStyle {
+  @apply text-[30px] font-medium;
+}
+
+/*# sourceMappingURL=settings.module.css.map */

@@ -1,0 +1,68 @@
+.cardContainer {
+  @apply grid grid-flow-row;
+}
+.cardContainer .cardBlock {
+  @apply bg-white rounded-[8px] border-gray-200 hover:shadow-md;
+}
+.cardContainer .cardBlock .cardHeader {
+  @apply flex items-center text-gray-800 font-medium text-[18px] 2xl:text-[24px];
+}
+.cardContainer .cardBlock .cardHeader .icon {
+  @apply mr-3 text-gray-800;
+}
+.cardContainer .cardBlock .cardContent {
+  @apply p-0 pb-6;
+}
+.cardContainer .cardBlock .cardContent .in {
+  @apply space-y-[1px];
+}
+.cardContainer .cardBlock .cardContent .in .inBlock {
+  @apply flex items-center justify-between;
+}
+.cardContainer .cardBlock .cardContent .in .inBlock .linkBlock {
+  @apply flex justify-between w-full items-center transition-colors px-6 py-[8px];
+}
+.cardContainer .cardBlock .cardContent .in .inBlock .linkBlock:hover {
+  @apply bg-blue-50 cursor-pointer;
+}
+.cardContainer .cardBlock .cardContent .in .inBlock .linkBlock .linkOpt {
+  @apply flex items-center;
+}
+.cardContainer .cardBlock .cardContent .in .inBlock .linkBlock .linkOpt .iconName {
+  @apply mr-3 text-stone-500;
+}
+.cardContainer .cardBlock .cardContent .in .inBlock .linkBlock .linkOpt .textItem {
+  @apply text-stone-500 text-[16px];
+}
+.cardContainer .cardBlock .cardContent .in .btnBlock {
+  @apply flex w-full items-center justify-between px-6 py-[8px];
+}
+.cardContainer .cardBlock .cardContent .in .btnBlock .btnOpt {
+  @apply flex items-center;
+}
+.cardContainer .cardBlock .cardContent .in .btnBlock .btnOpt .iconBtn {
+  @apply mr-3 text-stone-500;
+}
+.cardContainer .cardBlock .cardContent .in .btnBlock .btnOpt .btnText {
+  @apply text-stone-500 text-[16px];
+}
+.cardContainer .cardBlock .cardContent .in .btnBlock .btnOpt .btnStyle {
+  @apply flex items-center justify-center text-stone-500 text-[14px];
+}
+.cardContainer .lightGreenContainer {
+  @apply mt-8 rounded-[16px] p-6 hover:shadow-md border-[1px] border-emerald-400;
+}
+.cardContainer .lightGreenContainer .blockContent {
+  @apply space-y-[20px];
+}
+.cardContainer .lightGreenContainer .blockContent .blockHeader .blockInner {
+  @apply flex justify-start items-center;
+}
+.cardContainer .lightGreenContainer .blockContent .blockHeader .blockInner h2 {
+  @apply text-2xl font-medium text-emerald-600 dark:text-white;
+}
+.cardContainer .lightGreenContainer .blockContent .blockContainer {
+  @apply space-y-[15px];
+}
+
+/*# sourceMappingURL=cards.module.css.map */

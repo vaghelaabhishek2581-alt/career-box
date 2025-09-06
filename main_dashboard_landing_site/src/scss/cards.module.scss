@@ -1,0 +1,74 @@
+.cardContainer {
+  @apply grid grid-flow-row;
+  .cardBlock {
+    @apply bg-white rounded-[8px] border-gray-200 hover:shadow-md;
+
+    .cardHeader {
+      @apply flex items-center text-gray-800 font-medium text-[18px] 2xl:text-[24px];
+
+      .icon {
+        @apply mr-3 text-gray-800;
+      }
+    }
+    .cardContent {
+      @apply p-0 pb-6;
+
+      .in {
+        @apply space-y-[1px];
+
+        .inBlock {
+          @apply flex items-center justify-between;
+
+          .linkBlock {
+            @apply flex justify-between w-full items-center transition-colors px-6 py-[8px];
+            &:hover {
+              @apply bg-blue-50 cursor-pointer;
+            }
+            .linkOpt{
+              @apply flex items-center;
+
+              .iconName{
+                @apply mr-3 text-stone-500;
+              }
+              .textItem{
+                @apply text-stone-500 text-[16px];
+              }
+            }
+          }
+        }
+        .btnBlock{
+          @apply flex w-full items-center justify-between px-6 py-[8px];
+          .btnOpt{
+            @apply flex items-center;
+            .iconBtn{
+              @apply mr-3 text-stone-500;
+            }
+            .btnText{
+              @apply text-stone-500 text-[16px];
+            }
+            .btnStyle{
+              @apply flex items-center justify-center text-stone-500 text-[14px];
+            }
+          }
+        }
+      }
+    }
+  }
+  .lightGreenContainer{
+    @apply mt-8 rounded-[16px] p-6 hover:shadow-md border-[1px] border-emerald-400 ;
+    .blockContent{
+      @apply space-y-[20px];
+      .blockHeader{
+        .blockInner{
+          @apply flex justify-start items-center;
+          h2{
+            @apply text-2xl font-medium text-emerald-600 dark:text-white;
+          }
+        }
+      }
+      .blockContainer{
+        @apply space-y-[15px];
+      }
+    }
+  }
+}

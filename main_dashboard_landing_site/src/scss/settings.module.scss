@@ -1,0 +1,15 @@
+.accountSettings{
+  @apply mx-auto p-[10px] lg:p-[25px];
+  .pageHeading{
+    @apply mb-[20px] block;
+  }
+  .iconColorBlue{
+    @apply text-blue-700;
+  }
+  .iconColorRed{
+    @apply text-red-500;
+  }
+  .mainTitleStyle{
+    @apply text-[20px] lg:text-[30px] font-medium;
+  }
+}

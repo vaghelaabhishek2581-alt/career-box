@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.cardContainer {
+  @apply grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-4;
+
+  .cardStyle {
+    @apply w-full;
+
+    .card {
+      @apply bg-white rounded-lg shadow-md overflow-hidden border-[1px] border-gray-400 p-[20px] relative;
+
+      .nested-item {
+        @apply space-y-[5px];
+
+        .card-title {
+          @apply text-3xl font-medium text-blue-600;
+        }
+
+        .card-text {
+          @apply text-gray-500 text-sm;
+        }
+      }
+
+      .card-footer {
+        @apply mt-[20px] flex justify-between items-center;
+
+        .card-footer-text {
+          @apply flex justify-start items-center space-x-[5px];
+        }
+      }
+
+      .iconContainer {
+        @apply w-[50px] h-[50px] rounded-full bg-gray-50 flex justify-center items-center absolute top-[20px] right-[20px] text-gray-400;
+
+        .iconColor {
+          @apply w-6 h-6 text-blue-600;
+        }
+      }
+    }
+  }
+}
+
+.infoContainer {
+  @apply w-full space-y-[10px];
+
+  .infoText {
+    @apply text-[30px] text-blue-800 block font-semibold;
+  }
+
+}

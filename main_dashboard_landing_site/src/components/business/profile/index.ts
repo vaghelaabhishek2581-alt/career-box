@@ -1,0 +1,25 @@
+export { default as BusinessDetailsSection } from './BusinessDetailsSection'
+export { default as HighlightsSection } from './HighlightsSection'
+export { default as AboutSection } from './AboutSection'
+export { default as CoursesSection } from './CoursesSection'
+export { default as FacilitiesSection } from './about/FacilitiesSection'
+export { default as ReviewsSection } from './ReviewsSection'
+export { default as QuickLinksSection } from './QuickLinksSection'
+// export { default as HomeOverviewSection } from './HomeOverviewSection'
+
+// About tab sections
+export { default as RankingsSection } from './about/RankingsSection'
+export { default as PlacementsSection } from './about/PlacementsSection'
+export { default as AwardsSection } from './about/AwardsSection'
+export { default as TradeMarketsSection } from './about/TradeMarketsSection'
+export { default as QualitySection } from './about/QualitySection'
+export { default as ScholarshipsSection } from './about/ScholarshipsSection'
+export { default as LocationsSection } from './about/LocationsSection'
+export { default as ContactSection } from './about/ContactSection'
+
+// New listing components
+export { default as FacultySection } from './FacultySection'
+export { default as ProductsSection } from './ProductsSection'
+export { default as ServicesSection } from './ServicesSection'
+export { default as JobsSection } from './JobsSection'
+export { default as EventsSection } from './EventsSection'
